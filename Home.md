@@ -7,7 +7,7 @@
 
  * PDBO使用手册请参考[PDBO使用手册](https://github.com/CHINA-JD/presto/wiki/PDBO%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)
 
- * Presto参数说明请参考[Presto参数说明]()
+ * Presto参数说明请参考[Presto参数说明](https://github.com/CHINA-JD/presto/wiki/Presto%E5%8F%82%E6%95%B0%E8%AF%B4%E6%98%8E)
 
 ## General Changes
    * where条件和join连接条件中支持varchar到bigint和double的隐式转换
