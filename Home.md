@@ -1,3 +1,7 @@
+# Presto中文论坛
+
+ Presto中文社区[http://prestodb-china.com/](http://prestodb-china.com/)
+
 # Presto京东版本
 
  * 相关改造的使用手册[请点击](http://prestodb-china.com/bbs/forum.php?mod=viewthread&tid=8&extra=page%3D1)
@@ -41,8 +45,3 @@
      * 支持表数据缓存
 
      * 支持表切分时动态步长计算
-
-
-## 中文论坛
-
- Presto中文社区[http://prestodb-china.com/](http://prestodb-china.com/)
