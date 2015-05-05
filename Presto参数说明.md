@@ -154,7 +154,7 @@ http-server.auth.users-file | etc/config.properties | jetty HashLoginService 配
 jmx.rmiregistry.port | etc/config.properties | jmx注册端口 | null
 jmx.rmiserver.port | etc/config.properties | jmx 端口 | null
 hive.metastore-cache-ttl | etc/catalog/hive.properties | hive元数据缓存的过期时间 | 1h
-hive.metastore-refresh-interval | etc/catalog/hive.properties | hive元数据缓存的刷新时间 | 2m
+hive.metastore-refresh-interval | etc/catalog/hive.properties | hive元数据缓存的刷新时间 | 1s
 optimizer.optimize-hash-generation | 只需在Coordinator上etc/config.properties进行配置 | 表示是否启用对哈希聚合的优化，如果启用该选项，将会提升CPU使用率 | FALSE
 query.max-queued-queries | etc/config.properties | 普通查询队列的最大容量 | 1000
 query.max-concurrent-queries | etc/config.properties | 普通查询最大并发度 | 1000
