@@ -14,9 +14,9 @@
  * Presto参数说明请参考[Presto参数说明](https://github.com/CHINA-JD/presto/wiki/Presto%E5%8F%82%E6%95%B0%E8%AF%B4%E6%98%8E)
 
 ## General Changes
-   * where条件和join连接条件中支持varchar到bigint和double的隐式转换
+   * 支持varchar到bigint和double的隐式转换
 
-   * 动态加载catalog
+   * 动态加载、删除、修改catalog
 
    * 支持drop table(view) if exists语法(已合到presto的master版本中)
 
