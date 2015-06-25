@@ -32,6 +32,6 @@
 
      * 多节点读取一个表时，支持分批次从数据库中读取数据
 
-     * 支持Date、DateTime类型字段的条件下推至数据库
+     * 支持Varchar、Date、TimeStamp类型字段的条件下推至数据库
 
      * 从SQL Server数据库读取数据时，默认增加nolock属性
