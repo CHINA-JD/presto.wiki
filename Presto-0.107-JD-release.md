@@ -5,7 +5,7 @@
 
    * 添加 system session 参数query_max_memory,动态设置query.max-memory参数值(已合到presto的master版本中)
 
-   * 可定制参与SINGLE stage的节点，并可配置这些节点是否参与FIXED、SOURCE stage
+   * 可定制参与SINGLE stage的节点，并可配置这些节点是否参与FIXED、SOURCE stage [详细功能请点我](https://github.com/CHINA-JD/presto/wiki/%E8%8A%82%E7%82%B9%E5%AE%9A%E5%88%B6%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)
 
    * Fix bug
 
