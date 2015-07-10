@@ -118,9 +118,9 @@ CREATE TABLE `db_info` (
 ##测试用例
 ```
 INSERT INTO pdbo_table(dbtype,connectorid,presto_schema,presto_table) VALUES
-('MYSQL','mysql','dbtest','ad_effectiveness_index_slave'), 
-('MYSQL','mysql','dbtest','ad_effectiveness_index01'),  
-('SQLSERVER','sqlserver','dbo','jd_chuguan_2012'); 
+('MYSQL','mysql','dbtest','test0001'), 
+('MYSQL','mysql','dbtest','test0002'),  
+('SQLSERVER','sqlserver','dbo','test0003'); 
 
 INSERT INTO pdbo_route(tableid,dbhost,dbport,connection_properties,source_schema,source_table,splitfield,remotelyaccessible,presto_work_host,scannodenumber,fieldmaxvalue,fieldminvalue,uid) value
 (1,'127.0.0.1','3358','?autoReconnect=true&maxReconnects=5&connectTimeout=10000','db_test','test01',null,'Y',null,0,0,0,2),
