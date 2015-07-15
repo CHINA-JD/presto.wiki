@@ -198,10 +198,14 @@ jdbc-cache-expire-interval=5m
 #功能说明
 
 ##多个节点读取一个表
-在TABLE_ROUTE中增加一条记录，需要指定读取的节点个数和切分字段。例如：
+在pdbo_table和pdbo_route中增加一条记录，需要指定读取的节点个数和切分字段。例如：
 ```
-INSERT INTO TABLE_ROUTE(CONNECTIONURL,SCHEMANAME,TABLENAME,BASECATALOG,BASESCHEMA,BASETABLE,HOST,REMOTELYACCESSIBLE,SCANNODENUMBER, AUTOINCREMENTFIELD,UID) VALUES ('jdbc:mysql://127.0.0.2:3306/','testdb','test_table','test','test_db','testtable','127.0.0.2','N',2,’id’,'uid001');
-INSERT INTO DB_INFO(UID,USERNAME,PASSWORD) VALUES('uid001','username','password');
+INSERT INTO pdbo_table(dbtype,connectorid,presto_schema,presto_table) VALUES
+('MYSQL','mysql','dbtest','test0001'); 
+
+INSERT INTO pdbo_route(tableid,dbhost,dbport,connection_properties,source_schema,source_table,splitfield,remotelyaccessible,presto_work_host,scannodenumber,fieldmaxvalue,fieldminvalue,uid) value
+(1,'127.0.0.1','3358','?autoReconnect=true&maxReconnects=5&connectTimeout=10000','db_test','test01','id','Y',null,2,1000,1,null);
+
 ```
 
 ##分库分表
