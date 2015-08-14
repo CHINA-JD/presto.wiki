@@ -223,4 +223,4 @@ pdbo-connection-url=jdbc:mysql://127.0.0.1:3306
 pdbo-connection-user=username
 pdbo-connection-password=password
 ```
-日志收集开启只需要在table_route.pdboenable设置为Y即可
+日志收集开启只需要在pdbo_table.pdboenable设置为Y即可
