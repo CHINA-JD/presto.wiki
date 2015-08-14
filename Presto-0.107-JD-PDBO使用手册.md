@@ -210,13 +210,7 @@ INSERT INTO pdbo_route(tableid,dbhost,dbport,connection_properties,source_schema
 
 ##分库分表
 某些特定业务在使用MySQL分库分表时，会按照一定的业务规则将数据写入到指定表，但PDBO的分库分表功能不需要知道这些配置，依次将分表信息配置到TABLE_ROUTE中即可，并且在编写SQL查询时，各分表表名对外完全透明，只需要按照正常的业务逻辑写SQL即可。
-配置样例：
-```
-INSERT INTO TABLE_ROUTE(CONNECTIONURL,SCHEMANAME,TABLENAME,BASECATALOG,BASESCHEMA,BASETABLE,HOST,REMOTELYACCESSIBLE,SCANNODENUMBER, AUTOINCREMENTFIELD,UID) VALUES ('jdbc:mysql://127.0.0.2:3306/','testdb_0','test_table_0','test','test_db','testtable','127.0.0.2','N',1,null,'uid001'),
-('jdbc:mysql://127.0.0.2:3306/','testdb_1','test_table_1','test','test_db','testtable','127.0.0.2','N',1,null,'uid001'),
-('jdbc:mysql://127.0.0.2:3306/','testdb_2','test_table_3','test','test_db','testtable','127.0.0.2','N',1,null,'uid001');
-INSERT INTO DB_INFO(UID,USERNAME,PASSWORD) VALUES('uid001','username','password');
-```
+
 
 ##动态步长计算
 动态步长功能包含两个部分：日志收集和步长计算。其中步长计算在coordinator上进行的因此首先需要在config.properties中打开开启标示：
