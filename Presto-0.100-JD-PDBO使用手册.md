@@ -189,7 +189,7 @@ jdbc-cache-table-clause={"test_a":"ts >= '2015-04-01 00:00:00'","test_b":"id >= 
 jdbc-cache-refresh-interval=5m
 jdbc-cache-expire-interval=5m
 ```
-#实例配置参数说明：
+##实例配置参数说明：
 connection-url：在分库分表的配置中该参数指的是存储逻辑库表schema信息的数据库实例url（这里不存储实际的数据，只存储逻辑库表的shema信息）
 #功能说明
 
